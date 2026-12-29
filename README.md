@@ -1,14 +1,12 @@
 # Hi, I'm the founder of SolveOi
 
-I build websites, AI helpers and automation for small businesses at [SolveOi](https://solveoi.com).
+At [SolveOi](https://solveoi.com) we do websites, design, content, research, communication and PR, along with AI helpers and automation. Our website work covers the front end, the back end and the integrations between them.
 
 ## Live work
 
-- **[Sutro Ed](https://sutroed.com)**: a Bangla-first learning platform for BCS exam students. Live since 18 December 2026. Classes start on 2 January 2027.
-- **[Sutro MCQ](https://exam.sutroed.com)**: the exam platform beside it. One login has worked across both since 25 December 2026.
 - **[Symposium Insight](https://symposiuminsight.com)**: a content and course website.
 
-I keep the code for these private, because it's client work.
+I keep its code private, because it's client work.
 
 ## Things you can try
 
